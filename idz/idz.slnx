@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../EventListener/EventListener.csproj" Id="18c1edb3-8f8a-4315-9c82-cb6e3d71fdfd" />
+  <Project Path="../FileLibrary/FileLibrary.csproj" Id="b2adc653-b0e4-425e-9709-599b7aad44cb" />
+  <Project Path="idz.csproj" />
+</Solution>
